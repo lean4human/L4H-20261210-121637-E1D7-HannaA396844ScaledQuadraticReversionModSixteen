@@ -24,6 +24,30 @@
           "value": "这两条断言合在一起，给出了归一化生成函数从九次项起的模 16 余数模式。"
         }
       },
+      "review": {
+        "boundary_cases": "Degree eight is out of range and degree nine is in range. The exponent zero is allowed in the family formula and gives the excluded degree three.",
+        "correspondence": {
+          "conclusion": "The original residue-twelve biconditional and the implication from family nonmembership to divisibility by sixteen constitute the complete frozen proposition.",
+          "correspondence": "Both display languages and the frozen README agree with the Lean coefficient, substitution, natural-number index and exponent, integer remainder, divisibility, and conjunction.",
+          "definitions": "The series is over the integers and a(n) denotes its nth ordinary coefficient. Indices two times four to a nonnegative exponent plus one form the distinguished family.",
+          "hypotheses": "The zero constant term, first coefficient one and formal composition equation precede the index quantifier. Both conclusory clauses share the strict cutoff n greater than eight.",
+          "reviewer": "site-review-po6LvfHEeCO9YudHvt_6rBG86HtU9Y44849ghzZoqoU",
+          "scope": "This review covers Hanna’s original conjunctive conjecture. Goyal’s corrected full residue classification is identified separately as a reported result with its own scope and attribution.",
+          "source_statement": "OEIS A396844 COMMENTS first paragraph supplies the two conjuncts, and the heading, OFFSET, FORMULA and EXAMPLE supply the normalized generating series."
+        },
+        "dependencies": "OEIS A396844 supplies the original definition and claims. Mathlib supplies the formal language. The pinned TrureTuring module supplies the normalization and refutation declarations.",
+        "domains": "The series is in PowerSeries ℤ, coefficient remainders and divisibility are over ℤ, and n and k are naturals. The bilingual integer inequalities select the same domains.",
+        "evidence": {
+          "audit_sha256": "fab7a7e2de4fdaa7d78789a62fda5141847e6aaf444bce34a39c530d1bc75542",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f18834007e73a6f6e041cce892b81aaed3ee6c6f3bc04b19b2df91fb4159113b"
+        },
+        "nonvacuity": "Pinned generating_equation witnesses all three hypotheses simultaneously, and generating_unique identifies every normalized integer solution with the witness.",
+        "preparer": "site-publication-9d63e79d85c9831c7664647f1086a729b0a09ca5",
+        "reviewer": "site-review-po6LvfHEeCO9YudHvt_6rBG86HtU9Y44849ghzZoqoU",
+        "source_sha256": "87b1ac75a0f3afb0a751538b7a8a48b4d6445337f35027eeb83fde45c812606d",
+        "target_digest": "74b12d0ee49403cdaf10d2ccffec84639edd73bbb6d092ecc6bf6231c77dcaf3"
+      },
       "source": {
         "authors": [
           "Paul D. Hanna"
@@ -34,7 +58,7 @@
         "revision": "9d63e79d85c9831c7664647f1086a729b0a09ca5",
         "sha256": "87b1ac75a0f3afb0a751538b7a8a48b4d6445337f35027eeb83fde45c812606d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "74b12d0ee49403cdaf10d2ccffec84639edd73bbb6d092ecc6bf6231c77dcaf3"
     }
   }
