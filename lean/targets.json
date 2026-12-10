@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-121637-E1D7-HannaA396844ScaledQuadraticReversionModSixteen",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every integer $n>8$, does $a(n)\\equiv 12\\pmod{16}$ hold if and only if $n=2\\cdot 4^k+1$ for some integer $k\\ge 0$, with $16\\mid a(n)$ at every remaining index?",
+          "title": "Hanna’s modulo 16 conjecture for OEIS A396844",
+          "value": "The two clauses propose a complete residue pattern modulo sixteen for all coefficients of the normalized generating series beyond degree eight."
+        },
+        "zh": {
+          "statement": "对每个整数 $n>8$，是否都有 $a(n)\\equiv 12\\pmod{16}$ 当且仅当存在整数 $k\\ge 0$ 使 $n=2\\cdot 4^k+1$，且其余下标均满足 $16\\mid a(n)$？",
+          "title": "Hanna 关于 OEIS A396844 的模 16 猜想",
+          "value": "这两条断言合在一起，给出了归一化生成函数从九次项起的模 16 余数模式。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Paul D. Hanna"
+        ],
+        "locator": "OEIS A396844, COMMENTS, first paragraph, beginning “Conjecture: for n > 8”. The sequence is specified in the entry heading, OFFSET, the opening of FORMULA and the first two lines of EXAMPLE.",
+        "path": "README.md",
+        "prior_credit": "Paul D. Hanna posed the original conjecture in OEIS A396844. Dev D. Goyal’s October 28, 2026 OEIS comment gives the counterexample at n = 17 and cites his preprint for the corrected classification. TrureTuring’s pinned Lean declaration gives a formal refutation using the same index.",
+        "revision": "9d63e79d85c9831c7664647f1086a729b0a09ca5",
+        "sha256": "87b1ac75a0f3afb0a751538b7a8a48b4d6445337f35027eeb83fde45c812606d"
+      },
+      "state": "preparing",
+      "target_digest": "74b12d0ee49403cdaf10d2ccffec84639edd73bbb6d092ecc6bf6231c77dcaf3"
+    }
+  }
 }
