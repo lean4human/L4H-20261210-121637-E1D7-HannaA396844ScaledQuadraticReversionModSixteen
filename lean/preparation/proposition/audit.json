@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Degree zero is absent and degree one has coefficient one. Both are conditions on the series and the residue assertion starts at degree nine.",
+      "clause": "series-normalization",
+      "conclusion": "These coefficient conditions restrict the domain of the later residue claims to the normalized branch of the composition equation.",
+      "definitions": "The series begins in degree one, the degree-zero coefficient is zero, and a(n) denotes coefficient n of A in the integers.",
+      "dependencies": "Read OFFSET and FORMULA together with the first line of EXAMPLE. The pinned generating_equation and generating_unique justify existence and uniqueness.",
+      "hypotheses": "The OEIS EXAMPLE starts with x, so the first coefficient is one. The summation starts at one, giving the zero constant coefficient.",
+      "nonvacuity": "The fixed generating_equation theorem gives a concrete integral power series with both normalization conditions and the composition equation.",
+      "quantifiers": "The target ranges over every integer power series satisfying the hypotheses, which uniquely characterizes the specific series selected in the entry.",
+      "scope_and_credit": "The normalization comes from Paul D. Hanna's OEIS definition. The pinned existence and uniqueness declarations are TrureTuring companions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The lowest possible inner degree is two under normalization, and the right-hand side is a pure degree-two monomial.",
+      "clause": "formal-composition",
+      "conclusion": "The result of that substitution is exactly the monomial x squared. The two modular claims follow as the conclusions to be tested under this hypothesis.",
+      "definitions": "PowerSeries.subst composes the outer A with x times A minus four times x times the formal power-series square of A.",
+      "dependencies": "The OEIS heading and EXAMPLE give the equation. The frozen Lean uses Mathlib power-series substitution and the fixed existence witness has the same type.",
+      "hypotheses": "Both inner terms have a factor of x, giving a zero constant term and making formal substitution applicable in the integer power-series ring.",
+      "nonvacuity": "The fixed generatingSeries satisfies the very same substitution equation and the two coefficient conditions by generating_equation.",
+      "quantifiers": "The composition equality is a hypothesis on each normalized A before the universal quantifier over coefficient indices.",
+      "scope_and_credit": "The equation is Hanna's defining data for A396844. TrureTuring supplies a formal witness and a uniqueness theorem for the normalized equation.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Degree eight is excluded, degree nine is included, and the first eligible family member at nine is produced by exponent one.",
+      "clause": "eligible-indices",
+      "conclusion": "At each eligible degree the target asserts the residue-twelve equivalence together with the divisibility implication for that same degree.",
+      "definitions": "The degree index in coeff n A refers to the entry's ordinary coefficient indexing, with its first displayed term at n equal to one.",
+      "dependencies": "The strict bound comes from the first COMMENTS paragraph and the degree convention comes from OFFSET and the series expansion in FORMULA.",
+      "hypotheses": "The inequality is strict and occurs after all three series conditions. It scopes over the full conjunction of the two modular claims.",
+      "nonvacuity": "The supplied normalized series exists and eligible indices include nine and seventeen, so the common range condition has witnesses.",
+      "quantifiers": "Both conjuncts hold under the same universal assertion over n. Integers greater than eight and naturals greater than eight name the same indices.",
+      "scope_and_credit": "This is the threshold of Hanna's original conjecture. Goyal's later corrected classification covers the wider range of n at least two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Exponent zero is permitted in the family definition and gives index three outside the claim. Exponent one gives eligible index nine.",
+      "clause": "residue-twelve-iff",
+      "conclusion": "The displayed coefficient has residue twelve exactly at the indices two times four to the k plus one, with both implications present.",
+      "definitions": "Congruence to twelve is represented by integer remainder twelve modulo the positive integer sixteen. Family membership uses natural exponentiation.",
+      "dependencies": "This is the first clause of OEIS COMMENTS line 200. Goyal's corrected classification and the pinned Lean odd dyadic classification independently identify the same residue class.",
+      "hypotheses": "The same normalized integral series and n greater than eight govern this entire biconditional, including both directions.",
+      "nonvacuity": "The normalized series exists. Index nine is in the family and seventeen is outside it, so the family test distinguishes eligible indices.",
+      "quantifiers": "For every eligible n, the right side of the biconditional has a local existential quantifier over nonnegative exponents k.",
+      "scope_and_credit": "Hanna proposed this equivalence. Goyal reports its corrected-classification context and the pinned TrureTuring classification supports it. The disproof acts on the other conjunct.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The eligible index seventeen lies outside the family and its listed coefficient has remainder four, contradicting the divisibility conclusion.",
+      "clause": "off-family-divisibility",
+      "conclusion": "The target claims divisibility at every such index using an implication from nonmembership to divisibility. This is the second conjunct.",
+      "definitions": "Integer divisibility by sixteen means zero integer remainder modulo sixteen, and the coefficient has exactly the same definition as in the first clause.",
+      "dependencies": "COMMENTS line 200 provides the otherwise clause. Line 202 records the counterexample, and hanna_conjecture_false supplies the fixed formal negation.",
+      "hypotheses": "The clause is conditional on being outside the family after the common cutoff and normalization conditions have been imposed.",
+      "nonvacuity": "The normalized generatingSeries exists by the pinned theorem. Its coefficient at the eligible off-family index seventeen witnesses failure of the implication.",
+      "quantifiers": "For each eligible n, the premise negates the existence of any nonnegative exponent k giving that index in the specified family.",
+      "scope_and_credit": "Hanna proposed the divisibility assertion. Goyal gave the dated written counterexample and TrureTuring formally refuted the combined conjecture.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f18834007e73a6f6e041cce892b81aaed3ee6c6f3bc04b19b2df91fb4159113b",
+  "repository": "lean4human/L4H-20261210-121637-E1D7-HannaA396844ScaledQuadraticReversionModSixteen",
+  "reviewer_operation": "site-review-po6LvfHEeCO9YudHvt_6rBG86HtU9Y44849ghzZoqoU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first COMMENTS paragraph of the archived OEIS entry contains one conjecture with two independently answerable clauses under the same n greater than eight threshold. Heading, OFFSET, opening FORMULA and EXAMPLE provide the exact defining composition, degree indexing and normalization. The complete conjunction and the hypotheses each have anchored spans in the frozen README and Lean target. The second COMMENTS paragraph records a subsequent counterexample and corrected classification. The other entry sections contain identities, numerical illustrations, program and cross-references.",
+  "source_digest": "87b1ac75a0f3afb0a751538b7a8a48b4d6445337f35027eeb83fde45c812606d",
+  "target_id": "proposition"
+}
